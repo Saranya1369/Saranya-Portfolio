@@ -1,6 +1,6 @@
 <html>
   <head>
-    <title></title>
+    <title>Vuyyuri Saranya | Python Full Stack Developer</title>
     <link rel="stylesheet" href="style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
   </head>
@@ -21,14 +21,14 @@
         <p id="middle">I'm a Python Full Stack Developer</p>
         <p id="end">Passionate about building responsive, user-friendly web applications using Python, Flask, JavaScript, HTML, CSS, and MySQL. Continuously learning and creating projects that solve real-world problems.</p>
         <div class="in">
-<a href="https://www.linkedin.com/in/saranya-vuyyuri-2a60ab415/" target="_self"><img src="assets/linked.avif" alt="Linkedin" style="border-radius: 50%;"></a>
-           <a href="https://github.com/Saranya1369"><img src="assets/git.png" alt="GitHub" style="border-radius: 50%;"></a>
-           <a href="https://www.instagram.com/saranya1369/"><img src="assets/insta.jpg" alt="Instagram" style="border-radius: 50%;"></a>
-           <a href="https://www.facebook.com/jyoshitha.vuyyuri.1"><img src="assets/face.png" alt="Facebook" style="border-radius: 50%;"></a>
+<a href="https://www.linkedin.com/in/saranya-vuyyuri-2a60ab415/"><img src="assets/linked.avif" alt="Linkedin" style="border-radius: 50%; height:50px; width: 50px;"></a>
+           <a href="https://github.com/Saranya1369"><img src="assets/git.png" alt="GitHub" style="border-radius: 50%; height:50px; width: 50px;"></a>
+           <a href="https://www.instagram.com/saranya1369/"><img src="assets/insta.jpg" alt="Instagram" style="border-radius: 50%; height:50px; width: 50px;"></a>
+           <a href="https://www.facebook.com/jyoshitha.vuyyuri.1"><img src="assets/face.png" alt="Facebook" style="border-radius: 50%; height:50px; width: 50px;"></a>
         </div>
         <div class="pdf">
           <a href="assets/My_resume.pdf" download class="resume-btn">Download Resume</a>
-          <a href="" target="_blank" id="contacts"><p>Contact Me</p></a>
+          <a href="#contact" id="contacts"><p>Contact Me</p></a>
         </div>
       </div>
       <div class="in2">
@@ -36,11 +36,10 @@
       </div>
 
     </div>
-    <div class="outer">
-      <p id="about">About Me</p>
+    <div class="outer" id="about">
     <div class="about">
       <div class="about1">
-        <img src="assets/photo2.jpg" alt="Saranya Image" height="100%" width="100%" style="border-radius: 50%;">
+        <img src="assets/photo2.jpg" alt="Saranya Image" height="85%" width="85%" style="border-radius: 50%;">
       </div>
       <div class="about2">
         <div class="text">
@@ -71,7 +70,7 @@
   </div>
   <div class="education" id="education">
     <div class="ed1">
-      <img src="assets/grad.jpg" alt="Graduation Image" style="border-radius: 50%;">
+      <img src="assets/grad.jpg" alt="Graduation Image" style="border-radius: 50%; height:10%; width: 10%; ">
       <div class="text">
         <p id="journey">&mdash; &bull; My Journey &bull; &mdash;</p>
         <p id="edu">Education & Achievements</p>
@@ -292,11 +291,11 @@
             <p>I will get back to you as soon as possible.</p>
             <form onsubmit="handleSubmit(event)">
                 <div class="row">
-                    <input type="text" placeholder="Your Name">
-                    <input type="email" placeholder="Your Email">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
                 </div>
-                <input type="text" placeholder="Your Phone (Optional)">
-                <textarea placeholder="Your Message"></textarea>
+                <input type="text" name="phone" placeholder="Your Phone (Optional)">
+                <textarea name="message" placeholder="Your Message" required></textarea>
                 <button>✈ Send Message</button>
             </form>
             <div id="success" style="display:none; margin-top:20px; color:white;">Message sent successfully!</div>
