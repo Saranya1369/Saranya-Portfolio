@@ -250,7 +250,7 @@ li {
 }
 .about{
   margin-top: 0px;
-  min-height: 90vh;
+  min-height: 100vh;
   width:100%;
   background-color:rgb(53, 29, 119);
   display: flex;
@@ -260,12 +260,12 @@ li {
 }
 
 .about1{
-  height:80%;
-  width: 35%;
+  height: 60%;
+  width: 40%;
 
 }
 .about2{
-  height: 90%;
+  height: 60%;
   width: 55%;
 }
 #starts{
